@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PackMate | Your Trusted Moving Partner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <span class="ticker-item"><i class="fas fa-check-circle"></i> Household shifting</span>
+            <span class="ticker-item"><i class="fas fa-box-open"></i> Packing and unpacking</span>
+            <span class="ticker-item"><i class="fas fa-people-carry"></i> Loading and unloading</span>
+            <span class="ticker-item"><i class="fas fa-truck-moving"></i> Local and intercity moving</span>
+            <span class="ticker-item"><i class="fas fa-check-circle"></i> Household shifting</span>
+            <span class="ticker-item"><i class="fas fa-box-open"></i> Packing and unpacking</span>
+            <span class="ticker-item"><i class="fas fa-people-carry"></i> Loading and unloading</span>
+            <span class="ticker-item"><i class="fas fa-truck-moving"></i> Local and intercity moving</span>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+            <img src="logo.jpeg" alt="PackMate Logo" class="nav-logo-img">
+    
+        <div class="logo-text">
+            <span class="logo-pack">PACK MATE</span>
+            <span class="logo-sub">- MOVERS -</span>
+        </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="nav-contact">
+                <a href="tel:+918449168789" class="btn btn-primary"><i class="fas fa-phone"></i> 8449168789</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container relative-z">
+            <div class="hero-content fade-in">
+                <h1>WE PACK. WE MOVE. <span>WE CARE.</span></h1>
+                <p>Safe Packing. On-Time Delivery. Complete Relocation Solutions. From your old place to your new beginning, we've got you covered.</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary">Get a Free Quote</a>
+                    <a href="https://wa.me/918449168789" target="_blank" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="truck-animation-container relative-z">
+            <div class="road-line"></div>
+            <i class="fas fa-truck-fast animated-truck"></i>
+        </div>
+    </header>
+
+    <section id="booking" class="section bg-light">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-wrapper card fade-in">
+                    <h3>Ready to Move?</h3>
+                    <p class="form-sub">Fill out the form below and we will contact you immediately.</p>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="fullName" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="mobile" placeholder="Mobile Number" required>
+                        </div>
+                        <div class="grid-2-form">
+                            <div class="form-group">
+                                <input type="text" id="shiftFrom" placeholder="Moving From" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="shiftTo" placeholder="Moving To" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="shiftDate" placeholder="Shifting Date" onfocus="(this.type='date')" onblur="(this.type='text')" required>
+                        </div>
+                        <p id="form-error" class="error-msg">Please fill all fields.</p>
+                        <button type="submit" class="btn btn-primary w-100">Submit Booking</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info fade-in delay-1">
+                    <div class="section-header">
+                        <h2>Why Choose Us?</h2>
+                        <div class="underline"></div>
+                    </div>
+                    <div class="trust-badge card">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h4>Safe & Secure Packing</h4>
+                            <p>We handle your belongings like our own.</p>
+                        </div>
+                    </div>
+                    <div class="trust-badge card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>On-Time Delivery</h4>
+                            <p>Punctuality is our core promise to you.</p>
+                        </div>
+                    </div>
+                    <div class="trust-badge card">
+                        <i class="fas fa-tags"></i>
+                        <div>
+                            <h4>Affordable Pricing</h4>
+                            <p>Premium service without the premium price tag.</p>
+                        </div>
+                    </div>
+                    <div class="trust-badge card">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        <div>
+                            <h4>Zero Hidden Charges</h4>
+                            <p>100% transparent pricing with no last-minute surprises.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <h2>Moving Made Simple</h2>
+                <div class="underline"></div>
+                <p>Comprehensive moving solutions designed for your peace of mind.</p>
+            </div>
+            <div class="grid-4">
+                <div class="card service-card fade-in">
+                    <div class="icon-wrapper"><i class="fas fa-house"></i></div>
+                    <h3>Household Shifting</h3>
+                    <p>Complete home relocation handling your furniture and fragile items with expert care.</p>
+                </div>
+                <div class="card service-card fade-in delay-1">
+                    <div class="icon-wrapper"><i class="fas fa-building"></i></div>
+                    <h3>Office Relocation</h3>
+                    <p>Swift and organized shifting to ensure zero downtime for your business operations.</p>
+                </div>
+                <div class="card service-card fade-in delay-2">
+                    <div class="icon-wrapper"><i class="fas fa-box-open"></i></div>
+                    <h3>Safe Packaging</h3>
+                    <p>Using premium materials to pack and unpack your world safely.</p>
+                </div>
+                <div class="card service-card fade-in delay-3">
+                    <div class="icon-wrapper"><i class="fas fa-truck-moving"></i></div>
+                    <h3>Transport & Delivery</h3>
+                    <p>Reliable local and intercity transportation fleets for secure delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section bg-navy text-white text-center">
+        <div class="container relative-z">
+            <h2 class="text-orange" style="font-size: 2.5rem; margin-bottom: 20px;">PackMate Movers</h2>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto;">Your Trusted Moving Partner. We believe in taking the stress out of shifting. With a professional team, expert equipment, and a commitment to customer satisfaction, we make every move a happy move.</p>
+        </div>
+    </section>
+
+    <a href="https://wa.me/918449168789" target="_blank" id="waFloatBtn" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#home" class="logo" style="color: white; margin-bottom: 20px; display: block;">
+                    <span class="logo-pack">PACK MATE</span>
+                </a>
+                <p>We Pack. We Move. We Care.</p>
+                <div class="social-links mt-4">
+                    <a href="https://www.instagram.com/packmatemovers?igsh=b210NjQzdnE1YWJj" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/918449168789" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                </ul>
+            </div>
+            <div class="footer-services">
+                <h4>Contact Us</h4>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone text-orange"></i> 8449168789</li>
+                    <li><i class="fas fa-envelope text-orange"></i> packmatemovers@gmail.com </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PackMate Movers. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
